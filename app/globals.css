@@ -1,0 +1,41 @@
+@import "tailwindcss";
+
+:root {
+  --background: #fdf8f0;
+  --foreground: #0a4d59;
+  --color-teal-deep: #0a4d59;
+  --color-teal: #0f6674;
+  --color-teal-light: #7fd1c9;
+  --color-sand: #f5efe3;
+  --color-sand-light: #fdf8f0;
+  --color-gold: #ffd60a;
+  --color-gold-dark: #e0b800;
+  --color-ink: #123c40;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-teal-deep: var(--color-teal-deep);
+  --color-teal: var(--color-teal);
+  --color-teal-light: var(--color-teal-light);
+  --color-sand: var(--color-sand);
+  --color-sand-light: var(--color-sand-light);
+  --color-gold: var(--color-gold);
+  --color-gold-dark: var(--color-gold-dark);
+  --color-ink: var(--color-ink);
+  --font-sans: var(--font-noto-sans-tamil), var(--font-inter), sans-serif;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+}
+
+section[id] {
+  scroll-margin-top: 80px;
+}
